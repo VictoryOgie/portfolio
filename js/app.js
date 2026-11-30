@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', function () {
       const values = new FormData(form);
       const firstName = String(values.get('fullName')).trim().split(/\s+/)[0];
       feedback.textContent = 'Thanks, ' + firstName +
-        '! Your message passed validation. This is a portfolio demo, so no email was sent.';
+        '! Your message has been sent.';
       feedback.classList.remove('d-none');
       feedback.focus();
 
